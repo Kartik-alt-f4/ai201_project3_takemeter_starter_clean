@@ -1,0 +1,14 @@
+.env
+*.env
+env_store.txt
+
+# Colab / notebook checkpoints
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
